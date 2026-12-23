@@ -227,14 +227,14 @@
       }
     },
     {
-      "id": "dddas",
-      "title": "DDDAS — Deaf & Dumb Driving Assistant System",
+      "title": "Driving Assistant System for Deaf and Mute Individuals",
+      "id": "dasfdm",
       "category": "Embedded AI",
       "year": "2025",
       "status": "Graduation Project · Excellent",
       "featured": true,
       "summary": "Intelligent autonomous-driving assistant enabling deaf and mute individuals to drive, with on-board AI models and a dedicated GUI.",
-      "description": "Graduation project (Grade: **Excellent**), showcased at the Thebes Academy Projects Exhibition.\n\nDDDAS is an intelligent driving system that enables deaf and mute individuals to experience fully autonomous driving and integrate seamlessly into society. It features multiple custom AI models for real-time driver–passenger chat, road sign recognition, and auditory environment simulation to interpret surrounding sounds.\n\nA dedicated graphical user interface was designed for the system, which also supports satellite-based autonomous driving.",
+      "description": "Graduation project (Grade: **Excellent**), showcased at the Thebes Academy Projects Exhibition.\n\nDASDM is an intelligent driving system that enables deaf and mute individuals to experience fully autonomous driving and integrate seamlessly into society. It features multiple custom AI models for real-time driver–passenger chat, road sign recognition, and auditory environment simulation to interpret surrounding sounds.\n\nA dedicated graphical user interface was designed for the system, which also supports satellite-based autonomous driving.",
       "features": [
         "Real-time driver–passenger chat AI model",
         "Road sign recognition",
@@ -242,16 +242,6 @@
         "Dedicated GUI",
         "Satellite-based autonomous driving",
         "UART and I²C integration"
-      ],
-      "specs": [
-        {
-          "key": "Languages",
-          "value": "C, C++, Python, Bash"
-        },
-        {
-          "key": "Protocols",
-          "value": "UART, I²C"
-        }
       ],
       "tags": [
         "Embedded AI",
@@ -265,8 +255,18 @@
         "Bash"
       ],
       "cover": "",
-      "gallery": [],
+      "specs": [
+        {
+          "key": "Languages",
+          "value": "C, C++, Python, Bash"
+        },
+        {
+          "key": "Protocols",
+          "value": "UART, I²C"
+        }
+      ],
       "models": [],
+      "gallery": [],
       "links": {
         "github": "",
         "video": "",
