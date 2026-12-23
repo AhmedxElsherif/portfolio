@@ -1,6 +1,6 @@
 {
   "profile": {
-    "name": "Ahmed Hassan Muhamad",
+    "name": "Ahmed Hassan ElSherif",
     "title": "Embedded Systems Engineer",
     "tagline": "Hardware design · Embedded Linux · PCB · IoT",
     "summary": "Embedded Systems Engineer with strong experience in embedded Linux, PCB design, analog circuits, and product development. Skilled in designing end-to-end embedded solutions from concept to production, with additional expertise in R&D and IoT systems.",
@@ -227,8 +227,8 @@
       }
     },
     {
-      "title": "Driving Assistant System for Deaf and Mute Individuals",
       "id": "dasfdm",
+      "title": "Driving Assistant System for Deaf and Mute Individuals",
       "category": "Embedded AI",
       "year": "2025",
       "status": "Graduation Project · Excellent",
@@ -243,6 +243,16 @@
         "Satellite-based autonomous driving",
         "UART and I²C integration"
       ],
+      "specs": [
+        {
+          "key": "Languages",
+          "value": "C, C++, Python, Bash"
+        },
+        {
+          "key": "Protocols",
+          "value": "UART, I²C"
+        }
+      ],
       "tags": [
         "Embedded AI",
         "Autonomous",
@@ -255,18 +265,8 @@
         "Bash"
       ],
       "cover": "",
-      "specs": [
-        {
-          "key": "Languages",
-          "value": "C, C++, Python, Bash"
-        },
-        {
-          "key": "Protocols",
-          "value": "UART, I²C"
-        }
-      ],
-      "models": [],
       "gallery": [],
+      "models": [],
       "links": {
         "github": "",
         "video": "",
